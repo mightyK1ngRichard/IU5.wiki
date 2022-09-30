@@ -15,4 +15,4 @@
 <p align="center">
 <img width="1069" alt="image" align="middle" src="https://user-images.githubusercontent.com/90796324/193232554-bff63da2-e2d8-4dca-8d2e-b0187b021a1d.png"/>
 </p>
-<h2 align="center"> Рис.1.</h2>
+<h4 align="center"> Рис.1.</h4>
