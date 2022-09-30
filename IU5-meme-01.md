@@ -9,4 +9,10 @@
 1. Открыть мем.
 2. Прочитать.
 3. Восхититься.
-4. Поставить лайк.
+4. Постановка лайка (см рис.1.).
+<br>
+<h3> Приложения. </h3>
+<p align="center">
+<img width="1069" alt="image" align="middle" src="https://user-images.githubusercontent.com/90796324/193232554-bff63da2-e2d8-4dca-8d2e-b0187b021a1d.png"/>
+</p>
+<h2 align="center"> Рис.1.</h2>
